@@ -4,20 +4,22 @@
 
 using namespace std;
 
+void gotoxy(int x, int y)
+{
+    COORD xy;
+    xy.X = x;
+    xy.Y = y;
+    SetConsoleCursorPosition(GetStdHandle(STD_OUTPUT_HANDLE), xy);
+}
+
 int main()
 {
-    HWND console = GetConsoleWindow();
-    HDC output = GetDC(console);
-
-    COLORREF COLOR = RGB(255,255,255);
-
-    int pixel = 0;
-    for (float x = 0; x < 25; x += 0.05) {
-        SetPixel(output, pixel, int(sin(x)), COLOR);
-        pixel++;
+    int _x = 0;
+    for (float x = 0; x < 10; x += 0.1) {
+        gotoxy(_x, int(sin(x)*10)+10);
+        cout<<"*";
+        _x++;
     }
-
-    ReleaseDC(console, output);
 
     return 0;
 }
