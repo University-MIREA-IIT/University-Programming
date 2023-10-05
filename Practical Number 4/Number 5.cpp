@@ -15,10 +15,15 @@ void gotoxy(int x, int y)
 int main()
 {
     int _x = 0;
-    for (float x = 0; x < 10; x += 0.1) {
-        gotoxy(_x, int(sin(x)*10)+10);
+    for (float x = -10; x < 10; x += 0.1) {
+        gotoxy(_x, int(sin(x)*10)+12.5);
         cout<<"*";
         _x++;
+    }
+
+    for (int i = 0; i < 120; i++) {
+        gotoxy(i, 0);
+        cout << ' ';
     }
 
     return 0;

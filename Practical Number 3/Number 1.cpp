@@ -5,7 +5,7 @@ using namespace std;
 
 int main()
 {
-    float S, p, n, r, m;
+    long double S, p, n, r, m;
 
     cout<<"S=";
     cin>>S;
