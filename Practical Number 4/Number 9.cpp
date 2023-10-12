@@ -6,9 +6,9 @@ using namespace std;
 
 int char_to_int(char x) {
     if (isdigit(x)) {
-        return int(x) - 48;
+        return int(x)-48;
     } else {
-        return int(x) - 55;
+        return int(x)-55;
     }
 }
 
