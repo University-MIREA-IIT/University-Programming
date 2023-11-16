@@ -10,7 +10,9 @@
                 "${file}",
                 "-o",
                 "${fileDirname}\\${fileBasenameNoExtension}.exe",
-                "-lgdi32"
+                "-lgdi32",
+                "-DUNICODE",
+                "-std=c++17"
             ],
             "options": {
                 "cwd": "${fileDirname}"

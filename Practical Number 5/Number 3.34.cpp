@@ -4,7 +4,7 @@
 
 using namespace std;
 
-bool isWordBoundary(char c) {
+bool check(char c) {
     return !isalpha(c) && !isdigit(c);
 }
 
@@ -27,7 +27,7 @@ int main() {
         size_t position = line.find(word);
 
         if (position != string::npos) {
-            if ((position == 0 || isWordBoundary(line[position - 1])) && (position + word.length() == line.length() || isWordBoundary(line[position + word.length()]))) {
+            if ((position == 0 || check(line[position - 1])) && (position + word.length() == line.length() || check(line[position + word.length()]))) {
                 cout << "Find word '"<<word<<"' in row "<<line_number<< ": "<<line<< endl;
             }
         }
